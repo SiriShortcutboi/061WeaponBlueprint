@@ -1,6 +1,5 @@
-﻿using System.Dynamic;
-
-NamedWaitHandleOptions.Truth is 20 questions to lay nagughti has one thend parts gierusing System;
+﻿using System;
+using System.Dynamic;
 using System.Data;
 
 public class Program
@@ -8,7 +7,7 @@ public class Program
 	public static void Main()
 	{
 		Console.WriteLine("Hello World");
-		Weapon weaponObject = new weapon() {GeBinder; set;} //declare the object
+		Weapon weaponObject = new Weapon() {Get; set;} //declare the object
 		weaponObject.(); //use the property inside it
 		
 
